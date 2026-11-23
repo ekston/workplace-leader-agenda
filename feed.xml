@@ -6,8 +6,15 @@
     <description>A weekly executive agenda for workplace leaders: Microsoft 365, identity and AI signals that pass the budget, risk and friction gate. By Phillip Büchler, ekston.ch.</description>
     <copyright>© 2026 Phillip Büchler, ekston.ch</copyright>
     <language>en-ch</language>
-    <lastBuildDate>Mon, 16 Nov 2026 07:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 07:00:00 +0100</lastBuildDate>
     <atom:link href="https://workplaceleaders.ch/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Flat Licence vs. Metered Models</title>
+      <link>https://workplaceleaders.ch/editions/2026-11-23/</link>
+      <guid isPermaLink="true">https://workplaceleaders.ch/editions/2026-11-23/</guid>
+      <pubDate>Mon, 23 Nov 2026 07:00:00 +0100</pubDate>
+      <description>From mid-December, Copilot users who hit their model limit can carry on with paid Copilot Credits, and spending policies set to auto-apply new services include it without asking. The newest OpenAI model is metered too. Decide who may run past the limit and who pays, before the meter decides for you. Swiss tenants also have a data location deadline on 14 December.</description>
+    </item>
     <item>
       <title>Default-On AI vs. Deliberate Control</title>
       <link>https://workplaceleaders.ch/editions/2026-11-16/</link>

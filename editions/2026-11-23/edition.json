@@ -1,0 +1,494 @@
+{
+  "date": "2026-11-23",
+  "date_long": "November 23, 2026",
+  "kw": "48",
+  "pubdate_rfc822": "Mon, 23 Nov 2026 07:00:00 +0100",
+  "tradeoff_title": "Flat Licence vs. Metered Models",
+  "headline_html": "Flat licence<br><span class=\"red\">vs.</span> metered models.",
+  "summary": "From mid-December, Copilot users who hit their model limit can carry on with paid Copilot Credits, and spending policies set to auto-apply new services include it without asking. The newest OpenAI model is metered too. Decide who may run past the limit and who pays, before the meter decides for you. Swiss tenants also have a data location deadline on 14 December.",
+  "tradeoff": [
+    [
+      "The Tension",
+      "From mid-December, a Copilot user who hits the model limit in their licence gets a choice. They can drop back to Auto at no extra cost, or keep the model they picked and spend Copilot Credits. Spending policies with 'Auto-apply new services' switched on pick up this new service without anyone asking. The newest model works the same way: GPT-6.2 Sol comes with the licence, while GPT-6.2 Astra is pay-per-use only and runs on the OpenAI subprocessor setting that has been on by default since 24 July. Staff are already running into limits, and Workday's survey says half of AI users hit one last month. Keeping everyone on the flat licence keeps the bill predictable. Opening the meter gives people better models and a bill that, according to the BCG figure Microsoft quotes, mostly sits outside the IT budget already."
+    ],
+    [
+      "The Leadership Call",
+      "Who may run past the limit, and who pays when they do? If the answer is everyone, Finance finds out from the invoice. If it's nobody, people who are expected to use AI will look for another tool. Marsh reports that more than one in five employees already use AI tools their employer didn't supply."
+    ],
+    [
+      "The Decision",
+      "Before the mid-December rollout, check every Copilot spending policy and switch off 'Auto-apply new services' wherever nobody has agreed the spend. Open metered models to named groups that have a business owner and a monthly limit, and keep everyone else on Auto. Then use Agent 365's new cost views to show each business unit what it spends, so whoever owns the outcome also owns the bill."
+    ]
+  ],
+  "figures": [
+    [
+      "14",
+      "Signals passed the gate",
+      false
+    ],
+    [
+      "2",
+      "High severity",
+      false
+    ],
+    [
+      "4",
+      "Pillars",
+      false
+    ],
+    [
+      "3",
+      "Calls to make",
+      false
+    ],
+    [
+      "21 days",
+      "To the Swiss data location deadline",
+      true
+    ]
+  ],
+  "pillars": [
+    {
+      "n": "1",
+      "mark": "meter",
+      "tag": "Budget",
+      "name": "Financial & Licensing Realities",
+      "subtitle": "The best model is the metered one",
+      "reality": "Two Message Center posts this week move the line between included and paid. MC1557754 lets users carry on past their model limit with Copilot Credits, from early December in Frontier and mid-December for everyone. MC1560916 adds GPT-6.2 Sol to the licence and GPT-6.2 Astra as usage-based only. At Ignite, Microsoft also announced cost management and spend forecasts for agents in Agent 365, while basic usage insights for Microsoft's own agents no longer need an Agent 365 licence. And the Defender ISOC preview now includes 90 days of data retention for E5 and E7 customers, up from 30. That could move part of a Sentinel bill into a licence you already pay for, which makes it the rare licensing change that might save money.",
+      "action": "Ask Finance and IT to go through every Copilot spending policy this week, starting with 'Auto-apply new services'. Decide which groups may use metered models, and give each group a limit and an alert. If you run Sentinel on E5, ask the SOC and any MSSP to compare projected costs before anyone opts in to ISOC. It's still a preview, with no GA date or pricing published.",
+      "sources": [
+        [
+          "MC1557754",
+          "mc:MC1557754"
+        ],
+        [
+          "MC1560916",
+          "mc:MC1560916"
+        ],
+        [
+          "Ignite 2026 Book of News",
+          "bon"
+        ],
+        [
+          "Partner Center, Nov 2026",
+          "pc"
+        ]
+      ]
+    },
+    {
+      "n": "2",
+      "mark": "frame",
+      "tag": "Risk",
+      "name": "Governance & Data Hygiene",
+      "subtitle": "Where the data sits, and who decided",
+      "reality": "Swiss tenants have a deadline that isn't new but is now close. On 14 December the choice under Org settings > Organization profile > Data location takes effect. Tenants left on Off may see Exchange, SharePoint, OneDrive, Teams and Copilot data at rest stored in the EU Data Boundary instead of in Switzerland, and switching back later starts a move that can take about six months. The new OpenAI models add a second question, because Microsoft Learn says OpenAI-operated models are inside the EU Data Boundary but excluded from in-country processing commitments. On the identity side, Entra can now find local agents such as Claude Code and GitHub Copilot CLI and give them an Agent ID (preview). Microsoft's own researchers also showed that one phished device code can hand an attacker an AI coding agent session. That was a lab test, not an attack seen in the wild.",
+      "action": "In FINMA-regulated firms this decision belongs with whoever owns the outsourcing record under Circular 2018/3, not just the Microsoft 365 admin. Record the data location choice before 14 December, together with the OpenAI and Anthropic subprocessor settings, and update the nFADP record of processing activities. Security should add device-code phishing to awareness training and review OAuth grants for coding agents. Teams now separates meeting AI from transcription and can allow-list notetaker bots, so agree a 'who may record' rule with Legal, HR and your data protection officer.",
+      "sources": [
+        [
+          "Data residency, Product Terms",
+          "dr"
+        ],
+        [
+          "OpenAI as a subprocessor",
+          "oai"
+        ],
+        [
+          "Entra at Ignite",
+          "entra"
+        ],
+        [
+          "Microsoft Security blog",
+          "devcode"
+        ],
+        [
+          "MC1532253",
+          "mc:MC1532253"
+        ]
+      ]
+    },
+    {
+      "n": "3",
+      "mark": "pulse",
+      "tag": "DEX",
+      "name": "Digital Employee Experience",
+      "subtitle": "A second browser and URLs that change slowly",
+      "reality": "From early January the Copilot desktop app opens web links inside the app by default, right next to the chat. That's a second embedded browser beside your managed Edge, and the post says to act by 3 January. OneDrive's move to onedrive.cloud.microsoft now runs until the end of September 2027, so users will see two URL formats for most of next year. From 1 April 2027 SharePoint's 'tempauth' pre-authenticated URLs stop working, and Power Apps or flows that use them will break, sometimes only showing up as thumbnails and images that no longer load. On patching it was a quiet week: no new November regressions turned up beyond the printing and KMS issues covered last week.",
+      "action": "Decide before 3 January whether in-app browsing stays on. If your web filtering and download controls assume Edge, turning it off with the BrowsingEnabled policy is the simple answer until Microsoft documents the other policies. Allow *.cloud.microsoft on proxies, check any DLP rules keyed on sharepoint.com, and tell users the new domain is genuine before a phishing test teaches them otherwise. Ask the Power Platform team for a list of apps and flows that use tempauth URLs. Most of them belong to business units, so their owners need to be part of the fix.",
+      "sources": [
+        [
+          "MC1560922",
+          "mc:MC1560922"
+        ],
+        [
+          "MC1392563",
+          "mc:MC1392563"
+        ],
+        [
+          "MC1551122",
+          "mc:MC1551122"
+        ]
+      ]
+    },
+    {
+      "n": "4",
+      "mark": "rings",
+      "tag": "Culture",
+      "name": "Culture, Adoption & Change Velocity",
+      "subtitle": "Limits, hidden use and a training gap",
+      "reality": "This week's surveys point the same way. Workday found that 50% of AI users hit a usage limit in the past month, and 42% deliberately hid their AI use on a work task. Marsh found that 71% of employees have used AI at work but only 37% use it regularly, and that 78% of executives were offered AI training in the past year against 32% of entry-level staff. Forrester says only about a fifth of AI-using US enterprises are redesigning workflows around it. Picture Adele Vance in Accounts Payable, as an illustrative case: her manager expects AI use, she hits the limit on Thursday, and the approved way forward is a ticket. A personal chatbot is one browser tab away.",
+      "action": "Treat limit hits as demand data and look at who hits them and why. HR and line managers need one clear message on what's expected and what's allowed, and training has to reach entry-level and hourly staff as well as executives. When you report on adoption, ask business owners which workflow they actually changed. Forrester's advice is to manage AI as a portfolio with a named owner for each investment, and that's a good test for any new metered group.",
+      "sources": [
+        [
+          "Workday AI@Work",
+          "workday"
+        ],
+        [
+          "Marsh, Nov 2026",
+          "marsh"
+        ],
+        [
+          "Forrester",
+          "forrester"
+        ]
+      ]
+    }
+  ],
+  "calls": [
+    [
+      "CISO / Identity Lead",
+      "Agree the Swiss data location setting and the OpenAI and Anthropic subprocessor choices before 14 December, with the owner of the FINMA outsourcing record in the room. After that, coding agents: device-code phishing in awareness training, a review of OAuth grants, and Agent IDs for the local agents Entra now discovers."
+    ],
+    [
+      "Finance / Procurement Lead",
+      "Go through the Copilot spending policies before mid-December and switch off 'Auto-apply new services' where nobody agreed the spend. Agree which groups may use metered models and whose cost centre pays. If you're on E5 with Sentinel, ask for a cost comparison before anyone opts in to ISOC."
+    ],
+    [
+      "DEX / Endpoint Lead",
+      "Decide on Copilot in-app browsing before 3 January, and set BrowsingEnabled if the answer is no. Add *.cloud.microsoft to proxy and DLP rules, then start the tempauth inventory with the Power Platform team."
+    ]
+  ],
+  "antipattern_head": "Stop leaving Copilot spending policies on 'Auto-apply new services'.",
+  "antipattern_body": "It looks like a harmless convenience setting. From mid-December it means every new metered service Microsoft adds lands in your budget on the day it ships, including models used past the licence limit in Word, Excel, PowerPoint and Chat. Microsoft is very quick at adding new services, and most budget processes aren't. Keep auto-apply for a sandbox. In production, each new service should be a small decision with a name next to it, like any other contract change.",
+  "cliffs": [
+    [
+      "Early Dec 2026",
+      "Teams MeetingAI and TranscriptionWithMeetingAI policies start replacing the Copilot meeting policy (GA early to mid-January)",
+      "MC1532253",
+      false
+    ],
+    [
+      "09.12.2026",
+      "Claude models on by default for EU and EFTA tenants with no choice recorded (reminder)",
+      "MC1546438",
+      false
+    ],
+    [
+      "Mid-Dec 2026",
+      "Copilot users can continue past model limits on Copilot Credits; new service in spending policies",
+      "MC1557754",
+      true
+    ],
+    [
+      "14.12.2026",
+      "Swiss 'Store customer data in-country' choice takes effect",
+      "Data residency, Product Terms",
+      true
+    ],
+    [
+      "Late Dec 2026",
+      "Teams tenant policy for who can start recording and transcription",
+      "MC1560924",
+      false
+    ],
+    [
+      "03.01.2027",
+      "Act by: Copilot desktop app in-app browsing on by default (rollout through January)",
+      "MC1560922",
+      true
+    ],
+    [
+      "13.01.2027",
+      "Windows Server 2016 extended support ends",
+      "Windows release health",
+      false
+    ],
+    [
+      "Jan 2027",
+      "Teams allow-list for external notetaker bots",
+      "RM580451",
+      false
+    ],
+    [
+      "Late Jan 2027",
+      "Purview DLP for local AI agents in preview",
+      "MC1558037",
+      false
+    ],
+    [
+      "01.02.2027",
+      "Microsoft-provided SMS and voice MFA delivery retires (reminder)",
+      "Entra",
+      false
+    ],
+    [
+      "Q1 2027",
+      "Usage-based billing default-on for new Copilot Business in CSP (reminder, no day set)",
+      "Partner Center",
+      false
+    ],
+    [
+      "01.04.2027",
+      "SharePoint tempauth URLs retired; dependent Power Apps and flows break",
+      "MC1551122",
+      false
+    ]
+  ],
+  "items": [
+    {
+      "title": "Copilot users who hit their model limit can continue on Copilot Credits",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Budget",
+        "Friction"
+      ],
+      "severity": "High",
+      "deadline": "Mid-Dec 2026",
+      "sortDate": "2026-12-15",
+      "teams": "Finance, IT, Procurement",
+      "mc": "MC1557754",
+      "sowhat": "Users past the included model limit can keep their chosen model and spend Copilot Credits. A new 'Models with usage-based billing in Chat and Office' service appears in spending policies, and policies with 'Auto-apply new services' include it automatically. Frontier from early December, GA mid-December.",
+      "action": "Review spending policies before mid-December and switch off auto-apply where the spend isn't agreed. Decide which groups may continue on credits, with limits and alerts. Give the helpdesk an answer on Auto versus credits.",
+      "url": "mc:MC1557754",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "GPT-6.2 Sol joins the Copilot licence; GPT-6.2 Astra is metered and needs the OpenAI subprocessor",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Budget",
+        "Risk"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2099-01-01",
+      "teams": "Finance, Legal, IT",
+      "mc": "MC1560916",
+      "sowhat": "The strongest new model is usage-based only, so model choice becomes a cost decision per group. Astra needs the 'OpenAI as a subprocessor' setting, which Microsoft Learn says has been on for eligible tenants since 24 July 2026 unless an admin chose 'No users'. OpenAI-operated models are excluded from in-country processing commitments.",
+      "action": "Check the OpenAI subprocessor setting and record the choice next to the Anthropic one in the FINMA outsourcing and nFADP records. Decide who may use metered models.",
+      "url": "mc:MC1560916",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Agent 365 adds cost management and spend forecasts for AI; basic agent insights now free",
+      "feed": "Analyst/C-suite",
+      "lenses": [
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "December 2026 (value insights)",
+      "sortDate": "2026-12-31",
+      "teams": "Finance, IT",
+      "mc": "MC1560923",
+      "sowhat": "Cost management (preview) shows what drives spend across Cowork, Code, Copilot Studio, Autopilot and more, with limits, alerts and export for chargeback. Usage insights for Microsoft-built agents no longer need an Agent 365 licence; risk and Purview insights still do. Microsoft quotes BCG that more than 80% of corporate AI spend sits outside the IT budget.",
+      "action": "Use the free insights to show business units what they use. Agree chargeback with Finance before metered spend grows. Treat the paid governance tier as part of the E5 to E7 discussion.",
+      "url": "bon",
+      "site": "news.microsoft.com"
+    },
+    {
+      "title": "Defender ISOC preview adds SIEM features and 90-day retention for E5 and E7",
+      "feed": "Partner Center",
+      "lenses": [
+        "Budget"
+      ],
+      "severity": "Low",
+      "deadline": "",
+      "sortDate": "2099-01-02",
+      "teams": "Security, Finance",
+      "mc": "",
+      "sowhat": "SIEM capabilities move into Defender, and included retention rises from 30 to 90 days for eligible E5 and E7 customers. Existing Sentinel customers can opt in; nothing moves automatically. Part of a Sentinel bill could move into an existing licence.",
+      "action": "Ask the SOC and any MSSP for a projected cost comparison before opting in. It's a preview with no GA date or pricing published.",
+      "url": "pc",
+      "site": "learn.microsoft.com"
+    },
+    {
+      "title": "Swiss tenants: the in-country data storage choice takes effect on 14 December",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "High",
+      "deadline": "14 Dec 2026",
+      "sortDate": "2026-12-14",
+      "teams": "Legal, Security, IT",
+      "mc": "",
+      "sowhat": "Tenants in Switzerland (and France, Germany, Norway, Sweden) choose under Org settings > Organization profile > Data location whether data at rest stays in-country. Tenants left on Off may see data stored regionally in the EU Data Boundary, and moving back can take about six months. Not new this week, but three weeks away.",
+      "action": "Record the decision with the owner of the FINMA outsourcing record (Circular 2018/3) and update the nFADP record of processing activities before 14 December.",
+      "url": "dr",
+      "site": "learn.microsoft.com"
+    },
+    {
+      "title": "Entra discovers local agents like Claude Code and Copilot CLI; agent lifecycle policies GA",
+      "feed": "Entra/Security",
+      "lenses": [
+        "Risk",
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "Late Jan 2027 (DLP preview)",
+      "sortDate": "2027-01-25",
+      "teams": "Security, IT",
+      "mc": "MC1558037",
+      "sowhat": "With Defender and Global Secure Access, Entra can discover 60 local agent types and give each an Agent ID (preview). Lifecycle management is GA, with a default policy that disables agent identities inactive for 60 days. Purview DLP for local AI agents follows in preview from late January.",
+      "action": "Give discovered agents a human sponsor before the 60-day rule disables legitimate ones. Talk to engineering teams before their tools become governed identities.",
+      "url": "entra",
+      "site": "techcommunity.microsoft.com"
+    },
+    {
+      "title": "Device-code phishing can hand an attacker an AI coding agent session",
+      "feed": "Entra/Security",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2099-01-03",
+      "teams": "Security, IT",
+      "mc": "",
+      "sowhat": "In a lab test with GitHub Copilot CLI, Microsoft researchers showed one phished device-code approval could let an attacker steer an agent session, plant false memories and reach private repositories. It's a proof of concept, not an attack seen in the wild.",
+      "action": "Add device-code phishing to awareness training, review the 'Store local sessions in the Cloud' policy, and revoke unexpected OAuth grants.",
+      "url": "devcode",
+      "site": "microsoft.com"
+    },
+    {
+      "title": "Teams splits meeting AI from transcription and adds 'who can record' and notetaker bot controls",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk",
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "Early Dec 2026 to Jan 2027",
+      "sortDate": "2026-12-05",
+      "teams": "Legal, HR, IT",
+      "mc": "MC1532253, MC1560924, RM580451",
+      "sowhat": "MeetingAI and TranscriptionWithMeetingAI replace the Copilot meeting policy, and scripts using the old policy stop working. A tenant policy sets who can start recording, and an allow-list for external notetaker bots follows in January. Recording rules are where Legal, HR and IT usually disagree.",
+      "action": "Agree one 'who may record' rule and a bot allow-list with Legal, HR and the data protection officer. Update PowerShell scripts before the new controls go live.",
+      "url": "mc:MC1532253",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Copilot desktop app opens web links inside the app by default",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Friction",
+        "Risk"
+      ],
+      "severity": "Medium",
+      "deadline": "Act by 3 Jan 2027",
+      "sortDate": "2027-01-03",
+      "teams": "IT, Security",
+      "mc": "MC1560922",
+      "sowhat": "In-app browsing becomes on by default for Windows and Mac from early January. That's a second embedded browser next to managed Edge, which affects web filtering, download controls and support scripts.",
+      "action": "Decide before 3 January. If controls assume Edge, turn it off with the BrowsingEnabled policy until the other policies are documented.",
+      "url": "mc:MC1560922",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "OneDrive's move to onedrive.cloud.microsoft now runs until September 2027",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Friction"
+      ],
+      "severity": "Low",
+      "deadline": "End Sep 2027",
+      "sortDate": "2027-09-30",
+      "teams": "IT, Security",
+      "mc": "MC1392563",
+      "sowhat": "The rollout end moved from early August 2026 to end of September 2027. Both domains work side by side, so users see two URL formats for a long time and phishing training needs to mention it.",
+      "action": "Allow *.cloud.microsoft, check proxy and DLP rules keyed on sharepoint.com, and tell users the new domain is genuine.",
+      "url": "mc:MC1392563",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "SharePoint tempauth URLs end on 1 April 2027; some Power Apps and flows will break",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "1 Apr 2027",
+      "sortDate": "2027-04-01",
+      "teams": "IT",
+      "mc": "MC1551122",
+      "sowhat": "Custom controls, actions or connectors using temporary authentication URLs must move to Entra ID tokens. Symptoms include thumbnails and SharePoint images not loading. Most affected apps belong to business units.",
+      "action": "Ask the Power Platform team for an inventory of apps and flows using tempauth URLs and involve their business owners now.",
+      "url": "mc:MC1551122",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Workday: half of AI users hit usage limits last month, and 42% hide their AI use",
+      "feed": "Analyst/C-suite",
+      "lenses": [
+        "Friction",
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2099-01-04",
+      "teams": "HR, Finance, IT",
+      "mc": "",
+      "sowhat": "In an October survey of 6,000 workers, 50% of AI users hit a limit in the past month, and 42% deliberately concealed AI use on a work task. Expecting AI use while capping it sends a mixed message. Vendor survey, no Swiss breakdown.",
+      "action": "Treat limit hits as demand data. Align HR's expectations with the limits Finance and IT set.",
+      "url": "workday",
+      "site": "workday.com"
+    },
+    {
+      "title": "Marsh: 71% of employees have used AI at work, only 37% regularly; one in five use unsupplied tools",
+      "feed": "Analyst/C-suite",
+      "lenses": [
+        "Risk",
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2099-01-05",
+      "teams": "HR, Security",
+      "mc": "",
+      "sowhat": "Survey of more than 6,700 employees in 10 countries. More than one in five use AI tools their employer didn't supply, and 78% of executives were offered AI training against 32% of entry-level staff. Countries not listed, so no Swiss sample verified.",
+      "action": "Make sure training reaches entry-level and hourly staff, and publish which AI tools are approved.",
+      "url": "marsh",
+      "site": "mercer.com"
+    },
+    {
+      "title": "Forrester: only about a fifth of AI-using US enterprises are redesigning workflows",
+      "feed": "Analyst/C-suite",
+      "lenses": [
+        "Budget"
+      ],
+      "severity": "Low",
+      "deadline": "",
+      "sortDate": "2099-01-06",
+      "teams": "Finance, IT",
+      "mc": "",
+      "sowhat": "Forrester says models are only 10% to 25% of total AI spend and usage-based pricing makes spend depend on how AI is used. It advises managing AI as a portfolio with named owners. US data; full report paywalled and not read.",
+      "action": "Ask business owners which workflow changed before approving a new metered group.",
+      "url": "forrester",
+      "site": "forrester.com"
+    }
+  ],
+  "discarded": "MC1562275 new search for unlicensed users (UI change), the App Governance unified RBAC preview (MC1558114), Dataverse agent users with Entra agent accounts (MC1560996, niche), the Autopilot Frontier rollout (no admin date), the Azure Partner Shared Services retirement (partner-only), the Windows Server 2028 announcement (no date) and the Copilot Dashboard prompt category change (MC1560923). Interesting, but no decision needed this week.",
+  "method": "Signals from 16 to 23 November 2026, the week of Microsoft Ignite, across Message Center, the Microsoft 365 roadmap, Partner Center, Entra and Microsoft security blogs, Windows release health and analyst or vendor research. Many Ignite announcements are preview or Frontier only, and the items say so. Message Center items link to the public mirror at mc.merill.net. The 14 December data location deadline isn't new this week and is included because it's close. r/sysadmin couldn't be read directly this week, so the patch picture rests on Microsoft's release health pages and news coverage. The BCG figure is quoted from Microsoft's Copilot blog; the BCG report itself wasn't opened. Workday, Marsh and Forrester figures are their own survey results, and the Forrester report is paywalled. The nFADP reading of the Teams recording controls is ours, not Microsoft's.",
+  "urls": {
+    "bon": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+    "pc": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november",
+    "dr": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms?view=o365-worldwide",
+    "oai": "https://learn.microsoft.com/en-us/copilot/implement/openai-subprocessor",
+    "entra": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-changing-access-see-how-microsoft-entra-helps-you-stay-ahead-/4556456",
+    "devcode": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
+    "workday": "https://www.workday.com/en-us/perspectives/ai/ai-at-work-november.html",
+    "marsh": "https://www.mercer.com/en-us/about/newsroom/marsh-s-2026-hr-technology-s-impact-on-the-workforce-report/",
+    "forrester": "https://www.forrester.com/blogs/ai-roi-move-from-minutes-saved-to-value-created/",
+    "rh": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
+    "entraNov": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457"
+  }
+}

@@ -6,8 +6,15 @@
     <description>A weekly executive agenda for workplace leaders: Microsoft 365, identity and AI signals that pass the budget, risk and friction gate. By Phillip Büchler, ekston.ch.</description>
     <copyright>© 2026 Phillip Büchler, ekston.ch</copyright>
     <language>en-ch</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:00:00 +0100</lastBuildDate>
     <atom:link href="https://workplaceleaders.ch/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Keep Everything vs. Keep What You Need</title>
+      <link>https://workplaceleaders.ch/editions/2026-11-30/</link>
+      <guid isPermaLink="true">https://workplaceleaders.ch/editions/2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0100</pubDate>
+      <description>From mid-January, legacy Teams retention policies stop covering Copilot chats, and Microsoft 365 Backup can now keep SharePoint and OneDrive recovery points for up to 10 years. Decide how long Copilot conversations and backups are kept, and write down who decided. Also this week: OneDrive quotas shrink for some frontline users in January, and Microsoft confirmed that NTLM signing breaks some proxies and SSO tools.</description>
+    </item>
     <item>
       <title>Flat Licence vs. Metered Models</title>
       <link>https://workplaceleaders.ch/editions/2026-11-23/</link>

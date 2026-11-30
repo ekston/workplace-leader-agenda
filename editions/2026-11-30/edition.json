@@ -1,0 +1,508 @@
+{
+  "date": "2026-11-30",
+  "date_long": "November 30, 2026",
+  "kw": "49",
+  "pubdate_rfc822": "Mon, 30 Nov 2026 07:00:00 +0100",
+  "tradeoff_title": "Keep Everything vs. Keep What You Need",
+  "headline_html": "Keep everything<br><span class=\"red\">vs.</span> keep what you need.",
+  "summary": "From mid-January, legacy Teams retention policies stop covering Copilot chats, and Microsoft 365 Backup can now keep SharePoint and OneDrive recovery points for up to 10 years. Decide how long Copilot conversations and backups are kept, and write down who decided. Also this week: OneDrive quotas shrink for some frontline users in January, and Microsoft confirmed that NTLM signing breaks some proxies and SSO tools.",
+  "tradeoff": [
+    [
+      "The Tension",
+      "Two Message Center posts this week change how long Microsoft 365 remembers things. Microsoft 365 Backup can now keep SharePoint and OneDrive recovery points for up to 10 years instead of two. The default stays at one year, and the service is billed at a list price of USD 0.15 per GiB per month, which includes deleted and older versions held for recovery until the window runs out. Meanwhile, from mid-January, legacy Teams retention policies stop applying to Microsoft 365 Copilot interactions. If your tenant has relied on a Teams policy to keep or delete Copilot prompts and answers, that policy won't touch them any more, and you'll need a separate policy for the Copilot location. Swiss firms feel the pull from both sides. The Code of Obligations wants accounting records kept for ten years, and the nFADP wants personal data deleted once it's no longer needed."
+    ],
+    [
+      "The Leadership Call",
+      "Who decides how long Copilot conversations and backups are kept? In many tenants the honest answer is whoever set up the Teams retention policy a few years ago, before Copilot existed. A prompt such as 'summarise the credit file for this client' contains personal data and may also be a business record. And a 10-year backup of everything is also a 10-year copy of everything you promised to delete."
+    ],
+    [
+      "The Decision",
+      "Before mid-January, ask Legal, Compliance and the data protection officer to set a retention period for Copilot interactions, then create a Purview retention policy for the Copilot location that matches it. Set backup recovery windows by type of data, and use long windows only where a regulation or a real recovery need calls for them. Keep backup for recovery and Purview for records, so a longer backup window doesn't quietly become your records policy."
+    ]
+  ],
+  "figures": [
+    [
+      "12",
+      "Signals passed the gate",
+      false
+    ],
+    [
+      "3",
+      "High severity",
+      false
+    ],
+    [
+      "4",
+      "Pillars",
+      false
+    ],
+    [
+      "3",
+      "Calls to make",
+      false
+    ],
+    [
+      "Mid-Jan",
+      "Copilot chats leave Teams retention policies",
+      true
+    ]
+  ],
+  "pillars": [
+    {
+      "n": "1",
+      "mark": "meter",
+      "tag": "Budget",
+      "name": "Financial & Licensing Realities",
+      "subtitle": "Quotas, backups and phone calls get a price",
+      "reality": "MC1567261 fixes a licensing bug, and some users will notice. People on a Deskless (2 GB), Basic (5 GB) or Plan 2A (10 GB) storage plan who also have an add-on such as Microsoft 365 Copilot, Syntex or Viva Connections Premium have wrongly been given the standard 1 TB OneDrive. From early to late January the quota drops to what their plan includes, and anyone already over it gets a read-only OneDrive. It's called a bug fix, which is the politest way to take 99% of someone's storage away. The longer backup windows (MC1567262) are a cost question too, because deleted content stays billable for as long as the backup keeps it. Entra's 'bring your own telephony' option is now generally available next to CYOT, so SMS and voice MFA after 1 February 2027 becomes a contract you sign and pay for through Azure. And Microsoft is retiring OT security in Defender for IoT by October 2029 with no first-party replacement; the validated partners (Armis, Dragos, Forescout) are licensed separately.",
+      "action": "Run the over-quota report for OneDrive this month and put a number on it. For each affected group, Finance and IT choose between capacity packs, a different licence or a clean-up, and the helpdesk gets a script before the first read-only ticket arrives. Price backup windows per type of data before anyone picks 10 years for the whole tenant. If any group still needs SMS or voice codes after 1 February, choose CYOT or BYOT now and budget it; otherwise move those users to passkeys. If you use Defender for IoT for OT, start the partner evaluation, as new licences need lead time.",
+      "sources": [
+        [
+          "MC1567261",
+          "mc:MC1567261"
+        ],
+        [
+          "MC1567262",
+          "mc:MC1567262"
+        ],
+        [
+          "Backup pricing",
+          "bkprice"
+        ],
+        [
+          "MC1519855",
+          "mc:MC1519855"
+        ],
+        [
+          "Partner Center, Nov 2026",
+          "pc"
+        ]
+      ]
+    },
+    {
+      "n": "2",
+      "mark": "frame",
+      "tag": "Risk",
+      "name": "Governance & Data Hygiene",
+      "subtitle": "Copilot chats leave the Teams policy",
+      "reality": "Microsoft re-sent MC1481313 as a reminder on 25 November; the rollout, first planned for late October, now runs from mid-January to the end of January. From then, legacy Teams retention policies will be treated as Teams-only, so Copilot interactions they used to keep or delete fall outside them. Microsoft Learn says new retention policies have a separate 'Microsoft Copilot experiences' location, which also covers Copilot Studio and other AI apps when content capture is set up. On the threat side, Microsoft Threat Intelligence published a long analysis of ARTEX, an open-source AI penetration testing framework used by state-linked and criminal groups including Salt Typhoon, Onyx Sleet and Pearl Sleet. Microsoft says it doesn't bring new techniques, but it can go from reconnaissance to privileged access 'in a matter of minutes', and its most reliable signal is behaviour at machine speed rather than a fixed IP address or user agent.",
+      "action": "Ask records management to list every Teams retention policy that covers Copilot today and decide what should replace it before mid-January. In FINMA-regulated firms, Compliance should say whether Copilot prompts used in client work are records that must be kept; that's our reading of the risk, not Microsoft's. Update the nFADP record of processing with whatever period you choose. Security should follow Microsoft's ARTEX advice: turn on automatic attack disruption in Defender XDR, look for secrets in public repositories and reduce internet-facing exposure. Alerts based on request rate will catch more than block lists.",
+      "sources": [
+        [
+          "MC1481313",
+          "mc:MC1481313"
+        ],
+        [
+          "Retention for Copilot",
+          "purview"
+        ],
+        [
+          "ARTEX analysis",
+          "artex"
+        ],
+        [
+          "nFADP",
+          "fadp"
+        ],
+        [
+          "Code of Obligations",
+          "co"
+        ]
+      ]
+    },
+    {
+      "n": "3",
+      "mark": "pulse",
+      "tag": "DEX",
+      "name": "Digital Employee Experience",
+      "subtitle": "Sign-ins that fail, and a long weekend explained",
+      "reality": "Microsoft has now confirmed what admins reported two weeks ago. Since the 10 November updates, Windows clients offer NTLM signing by default, and some authentication proxies, SSO tools and app packaging tools fail with STATUS_LOGON_FAILURE because they don't implement the protocol correctly. The workaround, ClientAllowUnsignedNtlm=1, switches the new protection off again, and Microsoft says it may be removed later. In May 2027 servers start requiring signing. Microsoft also published its final report on the 12 to 14 November outage. According to The Register and Windows Central, a July code change in gateway servers, about 14% of capacity offline and failed containment combined, and at the worst point more than 80% of North American gateways stopped responding. Enterprise mail was delivered in the end. Further out, Teams mobile needs at least version 1416/1.0.0.2026151302 on Android or 8.19.0 on iOS by 1 April 2027, or opening, previewing and sharing files may fail.",
+      "action": "Keep a list of every system that fails NTLM sign-in, open a vendor ticket for each, and use the registry workaround only on named machines with an end date. Where you can, move those paths to Kerberos before May. Use the outage report in your FINMA operational resilience work (Circular 2023/1): check whether your tolerance for disruption of critical functions assumed Exchange Online and Teams would be back within hours, and test how you'd reach staff without them. Set a minimum Teams version in your mobile app management now. For the Copilot desktop app, Microsoft has published the missing in-app browser policies (MC1568702), so the 3 January decision can follow your Edge rules.",
+      "sources": [
+        [
+          "KB5135557",
+          "kb"
+        ],
+        [
+          "MC1549242",
+          "mc:MC1549242"
+        ],
+        [
+          "The Register, NTLM",
+          "regntlm"
+        ],
+        [
+          "The Register, outage report",
+          "regout"
+        ],
+        [
+          "Windows Central, outage",
+          "wcout"
+        ],
+        [
+          "FINMA circulars",
+          "finma"
+        ],
+        [
+          "MC1567258",
+          "mc:MC1567258"
+        ],
+        [
+          "MC1568702",
+          "mc:MC1568702"
+        ]
+      ]
+    },
+    {
+      "n": "4",
+      "mark": "rings",
+      "tag": "Culture",
+      "name": "Culture, Adoption & Change Velocity",
+      "subtitle": "Quiet resistance, and metrics switched on",
+      "reality": "Gartner has named 'AI sabotage' as a management risk. As reported by People Matters, Gartner cites a Writer survey in which 29% of employees said they had obstructed their company's AI adoption, close to half among Gen Z. Gartner's own figures show the share of employees who use AI and see it positively falling from 23% to 19%, only 28% saying they've had enough information about what AI means for their work, and a warning that companies could fail to recover 50% of their AI investments by 2028. Separately, MC1523085 turns GitHub Copilot metrics on by default in the Viva Insights consumption dashboard from mid-December, and removes the opt-in. People who already see those reports may start seeing developer data. Picture Adele Vance, as an illustrative case, finding out from a screenshot in a team meeting that her GitHub Copilot use now shows up on a dashboard, with nobody having told her beforehand.",
+      "action": "Before mid-December, check who can see consumption insights and tell developers what will become visible and why. In Switzerland, Article 26 of Ordinance 3 to the Employment Act restricts systems that monitor employee behaviour, so HR and the data protection officer should look at this before managers do; that's our reading, not legal advice. On adoption, the 28% figure is the cheap one to fix. Explain in plain words what AI changes in each role, and train people below management level, not only the leadership team.",
+      "sources": [
+        [
+          "Gartner via People Matters",
+          "gartner"
+        ],
+        [
+          "Gartner research note",
+          "gartnerdoc"
+        ],
+        [
+          "MC1523085",
+          "mc:MC1523085"
+        ],
+        [
+          "ArGV 3",
+          "argv3"
+        ]
+      ]
+    }
+  ],
+  "calls": [
+    [
+      "CISO / Identity Lead",
+      "Agree a retention period for Copilot interactions with Compliance and the data protection officer, and have the Purview policy live before mid-January. Allow the NTLM workaround only on named machines with an end date and a vendor ticket. Turn on automatic attack disruption in Defender XDR, and settle who still needs SMS or voice MFA after 1 February."
+    ],
+    [
+      "Finance / Procurement Lead",
+      "Ask IT for the list of users whose OneDrive will shrink in January, and decide per group whether to buy capacity or clean up. Agree a price per type of data before anyone sets a 10-year backup window. Budget a telephony provider if SMS stays, and check OT licensing if you use Defender for IoT."
+    ],
+    [
+      "DEX / Endpoint Lead",
+      "Track NTLM sign-in failures by system and plan the Kerberos moves before May. Set a minimum Teams mobile version in app management ahead of 1 April, decide on Copilot in-app browsing before 3 January using the new policies, and give the helpdesk a script for read-only OneDrives."
+    ]
+  ],
+  "antipattern_head": "Stop treating backup as your records policy.",
+  "antipattern_body": "A 10-year recovery window is now a drop-down in the admin center, and it's tempting to pick the biggest number and call retention done. Backup exists so you can restore after a mistake or an attack. It doesn't decide what counts as a business record, it won't delete personal data when the purpose ends, and deleted content stays on the bill until the window runs out. Choose the window for how far back you might need to restore, and leave what's kept as a record to the Purview retention policies that Records and Legal own.",
+  "cliffs": [
+    [
+      "04.12.2026",
+      "Cross-tenant Calendar Sharing via Cross-Tenant Access Policy finishes rolling out; EWS-based sharing is being deprecated",
+      "MC1446796",
+      false
+    ],
+    [
+      "09.12.2026",
+      "Claude models on by default for EU and EFTA tenants with no choice recorded (reminder)",
+      "MC1546438",
+      false
+    ],
+    [
+      "14.12.2026",
+      "Swiss 'Store customer data in-country' choice takes effect (reminder)",
+      "Data residency, Product Terms",
+      true
+    ],
+    [
+      "Mid-Dec 2026",
+      "Copilot users can continue past model limits on Copilot Credits (reminder)",
+      "MC1557754",
+      false
+    ],
+    [
+      "Mid-Dec 2026",
+      "GitHub Copilot metrics on by default in Viva Insights; opt-in removed (complete by mid-January)",
+      "MC1523085",
+      true
+    ],
+    [
+      "03.01.2027",
+      "Act by: Copilot desktop app in-app browsing on by default; browser policies now available",
+      "MC1560922, MC1568702",
+      false
+    ],
+    [
+      "Jan 2027",
+      "OneDrive quota corrected for Deskless, Basic and Plan 2A users with add-ons; over-quota OneDrives go read-only",
+      "MC1567261",
+      true
+    ],
+    [
+      "13.01.2027",
+      "Windows Server 2016 extended support ends (reminder)",
+      "Windows release health",
+      false
+    ],
+    [
+      "Mid-Jan 2027",
+      "Legacy Teams retention policies stop covering Copilot interactions (complete by end of January)",
+      "MC1481313",
+      true
+    ],
+    [
+      "01.02.2027",
+      "Microsoft-provided SMS and voice MFA retires; CYOT and BYOT available",
+      "MC1519855",
+      true
+    ],
+    [
+      "01.03.2027",
+      "SharePoint blocks new classic publishing sites; tenant override removed",
+      "MC1565964",
+      false
+    ],
+    [
+      "01.04.2027",
+      "Teams mobile needs a minimum version for file access; SharePoint tempauth URLs retired",
+      "MC1567258, MC1551122",
+      false
+    ],
+    [
+      "May 2027",
+      "Windows servers require NTLM signing by default",
+      "KB5135557",
+      false
+    ],
+    [
+      "Oct 2029",
+      "OT security in Defender for IoT retired, with no first-party replacement",
+      "Partner Center",
+      false
+    ]
+  ],
+  "items": [
+    {
+      "title": "OneDrive quotas shrink in January for Deskless, Basic and Plan 2A users who also hold an add-on",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Budget",
+        "Friction"
+      ],
+      "severity": "High",
+      "deadline": "Early–late Jan 2027",
+      "sortDate": "2027-01-05",
+      "teams": "IT, Finance, Procurement",
+      "mc": "MC1567261",
+      "sowhat": "Users with a 2, 5 or 10 GB storage plan combined with add-ons such as Microsoft 365 Copilot, Syntex or Viva Connections Premium were wrongly given 1 TB. From early January the quota drops to the plan's allowance, and OneDrives already over it become read-only.",
+      "action": "Run the over-quota report now. Per group, choose capacity packs, a licence change or a clean-up, and brief the helpdesk before January.",
+      "url": "mc:MC1567261",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Microsoft 365 Backup can keep SharePoint and OneDrive recovery points for up to 10 years",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Budget",
+        "Risk"
+      ],
+      "severity": "Medium",
+      "deadline": "Available now",
+      "sortDate": "2026-11-24",
+      "teams": "Finance, Legal, IT",
+      "mc": "MC1567262",
+      "sowhat": "Recovery windows from 3 months to 10 years are now available for SharePoint and OneDrive (Exchange stays at up to 2 years; default stays at 1 year). Backup is billed at a list price of USD 0.15 per GiB per month, and deleted or versioned content counts until it expires from the backup.",
+      "action": "Set windows per type of data with Finance, Legal and Records. Don't use a long backup window as a substitute for Purview retention.",
+      "url": "mc:MC1567262",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Defender for IoT OT security is deprecated, retiring October 2029 with no first-party replacement",
+      "feed": "Partner Center",
+      "lenses": [
+        "Budget"
+      ],
+      "severity": "Low",
+      "deadline": "Oct 2029",
+      "sortDate": "2029-10-01",
+      "teams": "Security, Procurement",
+      "mc": "",
+      "sowhat": "Microsoft won't sell OT security in Defender for IoT to new customers and honours existing agreements until October 2029. Continued OT coverage means a validated partner (Armis, Dragos or Forescout) with separate licensing and deployment. Enterprise IoT in Defender for Endpoint isn't affected.",
+      "action": "If you use it, start the partner evaluation and put the licence change into the 2027–2028 budget.",
+      "url": "pc",
+      "site": "learn.microsoft.com"
+    },
+    {
+      "title": "Entra 'bring your own telephony' is generally available; Microsoft-provided SMS and voice MFA retires 1 February",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Budget",
+        "Risk"
+      ],
+      "severity": "Medium",
+      "deadline": "1 Feb 2027",
+      "sortDate": "2027-02-01",
+      "teams": "Security, Procurement, Finance",
+      "mc": "MC1519855",
+      "sowhat": "BYOT joined CYOT as generally available on 23 November. Both run through your Azure subscription and your own provider account. Microsoft recommends phishing-resistant methods and telephony only where there's a business, regulatory or technical need.",
+      "action": "Name the users who really need SMS or voice, pick CYOT or BYOT and budget it, and move everyone else to passkeys before 1 February.",
+      "url": "mc:MC1519855",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Legacy Teams retention policies stop covering Copilot interactions from mid-January",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "High",
+      "deadline": "Mid–end Jan 2027",
+      "sortDate": "2027-01-15",
+      "teams": "Legal, IT, Security",
+      "mc": "MC1481313",
+      "sowhat": "Teams retention policies that also kept or deleted Microsoft 365 Copilot prompts and responses become Teams-only. Copilot interactions then need a policy for the 'Microsoft Copilot experiences' location. Reminder updated 25 November; rollout moved from late October to mid-January.",
+      "action": "List the Teams policies that cover Copilot today, agree a Copilot retention period with Compliance and the DPO, create the Copilot policy and update the nFADP record of processing.",
+      "url": "mc:MC1481313",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Microsoft: threat actors use the ARTEX AI framework to go from reconnaissance to privileged access in minutes",
+      "feed": "Entra/Security",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2099-01-01",
+      "teams": "Security, IT",
+      "mc": "",
+      "sowhat": "Microsoft Threat Intelligence names Salt Typhoon, Crystal Typhoon, Storm-0940, Storm-3358, Onyx Sleet and Pearl Sleet among ARTEX users. No new techniques, but machine-speed attacks on web apps, credentials and exposed secrets; IPs and user agents vary, so behaviour is the reliable signal.",
+      "action": "Turn on automatic attack disruption in Defender XDR, scan public repositories for secrets and cut internet-facing exposure. Prefer rate-based detections over block lists.",
+      "url": "artex",
+      "site": "microsoft.com"
+    },
+    {
+      "title": "GitHub Copilot metrics appear by default in Viva Insights from mid-December; the opt-in goes away",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk",
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "Mid-Dec 2026 – mid-Jan 2027",
+      "sortDate": "2026-12-15",
+      "teams": "HR, Legal, IT",
+      "mc": "MC1523085",
+      "sowhat": "Admins can no longer withhold GitHub Copilot metrics in the consumption dashboard. People who already have access to those reports may start seeing developer usage. In Switzerland, behaviour-monitoring limits in ArGV 3 Art. 26 may apply (our reading).",
+      "action": "Review who can see consumption insights, tell developers what becomes visible, and involve HR and the DPO before mid-December.",
+      "url": "mc:MC1523085",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Microsoft confirms NTLM signing breaks some proxies, SSO and app packaging tools; workaround turns the protection off",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Friction",
+        "Risk"
+      ],
+      "severity": "High",
+      "deadline": "May 2027 (servers require signing)",
+      "sortDate": "2027-05-01",
+      "teams": "IT, Security",
+      "mc": "MC1549242",
+      "sowhat": "Since the 10 November updates, clients offer NTLM signing by default. Products that send an incomplete CHALLENGE_MESSAGE fail with STATUS_LOGON_FAILURE. The ClientAllowUnsignedNtlm=1 workaround disables the new behaviour and may be removed later. Carried over from 16 November: what's new is Microsoft's confirmation (KB known issue added 20 November, MC updated 24 November).",
+      "action": "Track failing systems, open vendor tickets, use the workaround only on named machines with an end date, and move paths to Kerberos before May 2027.",
+      "url": "kb",
+      "site": "support.microsoft.com"
+    },
+    {
+      "title": "Final report on the 12–14 November Microsoft 365 outage: latent gateway bug, reduced capacity, failed containment",
+      "feed": "Community sentiment",
+      "lenses": [
+        "Risk",
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2099-01-02",
+      "teams": "IT, Security",
+      "mc": "",
+      "sowhat": "Press coverage of Microsoft's final post-incident report: a July code change, about 14% of server capacity offline and failed containment combined; more than 80% of North American gateways were unresponsive at the worst point. Enterprise mail was delivered; some consumer messages expired. Microsoft plans smaller failure zones and more realistic load tests.",
+      "action": "Feed the report into FINMA operational resilience work (Circular 2023/1): check tolerances for disruption of critical functions and test staff communication without Exchange Online and Teams.",
+      "url": "regout",
+      "site": "theregister.com"
+    },
+    {
+      "title": "Teams mobile needs a minimum version by 1 April 2027 or file access may fail",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "1 Apr 2027",
+      "sortDate": "2027-04-01",
+      "teams": "IT",
+      "mc": "MC1567258",
+      "sowhat": "Teams mobile moves file access from pre-authenticated URLs to Entra ID. Older than Android 1416/1.0.0.2026151302 or iOS 8.19.0, users can't open, preview, download or upload files, play videos or share slides with PowerPoint Live. Microsoft warns against disabling tempauth by PowerShell before 1 April.",
+      "action": "Set a minimum app version in mobile app management and tell users with unmanaged phones now.",
+      "url": "mc:MC1567258",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Copilot desktop app gets enterprise policies for its built-in browser",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk",
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "Act by 3 Jan 2027",
+      "sortDate": "2027-01-03",
+      "teams": "IT, Security",
+      "mc": "MC1568702",
+      "sowhat": "New policies cover security, privacy, content access, authentication, network behaviour and downloads for in-app browsing on Windows and Mac. Carried over from 23 November (MC1560922). MC1568702 describes BrowsingEnabled as off by default, while MC1560922 says browsing becomes on by default in January; we couldn't reconcile the two.",
+      "action": "Mirror your Edge rules in the new policies or keep BrowsingEnabled off, and check the actual setting in your tenant.",
+      "url": "mc:MC1568702",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Gartner: three in ten employees obstruct AI adoption; half of AI investment may not be recovered by 2028",
+      "feed": "Analyst/C-suite",
+      "lenses": [
+        "Friction",
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2099-01-03",
+      "teams": "HR, IT, Finance",
+      "mc": "",
+      "sowhat": "Gartner cites a Writer survey: 29% of employees obstructed AI adoption, nearly half among Gen Z. Positive active users fell from 23% to 19%, and only 28% feel informed about what AI means for their work. Reported by People Matters (30 Nov); the Gartner note is paywalled and wasn't read.",
+      "action": "Explain what AI changes in each role, train below management level, and measure workflow change before buying more seats.",
+      "url": "gartner",
+      "site": "peoplematters.in"
+    }
+  ],
+  "discarded": "The Windows Server 2025 hotpatch stop error 0x139 (MC1568439; the out-of-band fix installs automatically without a restart), Copilot Workspaces replacing agent selection with agentic chat (MC1550540, Frontier only), the Viva Engage iOS minimum version (MC1567253), the retirement of legacy Engage live event creation (MC1552394), the Power Platform inventory export preview ending on 1 December (MC1567221), auto-labelling for legacy Office formats (MC1530948), Insider Risk alert classification (MC1568697), the Windows Server 2028 preview (MC1567251) and the Partner Center Ignite recap posts. SharePoint's classic publishing block (MC1565964) is listed as a cliff only.",
+  "method": "Signals from 23 to 30 November 2026 across Message Center (via the public mirror at mc.merill.net, which had nothing newer than 25 November, the US Thanksgiving week), Partner Center, Microsoft Learn, Microsoft security and Windows support pages, and news and analyst coverage. r/sysadmin couldn't be read directly again (Reddit blocked the box), so the patch picture rests on Microsoft's KB and news reports. The NTLM item and the Copilot in-app browsing item carry over from earlier editions with new movement; the 14 December data location date and the Claude default are reminders. MC1481313 isn't new (first published 28 September) but was updated in the window with a later date. The outage details come from The Register and Windows Central; Microsoft's report sits in the admin center and wasn't opened. The Gartner figures come from secondary coverage, and the Gartner note itself is paywalled. The FINMA, nFADP, Code of Obligations and ArGV 3 readings are ours, not legal advice. MC1568702 and MC1560922 disagree on whether in-app browsing is on by default; we couldn't verify which applies to your tenant.",
+  "urls": {
+    "kb": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/11/kb5135557-ntlm-signing-security-improvements",
+    "regntlm": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085",
+    "regout": "https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656",
+    "wcout": "https://www.windowscentral.com/microsoft/microsoft-reveals-how-a-hidden-software-defect-spiraled-into-a-global-outlook-outage",
+    "artex": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+    "pc": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november",
+    "bkprice": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-pricing",
+    "purview": "https://learn.microsoft.com/en-us/purview/retention-policies-copilot",
+    "gartner": "https://www.peoplematters.in/news/ai-and-emerging-tech/3-in-10-employees-admit-sabotaging-ai-adoption-at-work-report-finds-53632",
+    "gartnerdoc": "https://www.gartner.com/en/documents/8645397",
+    "finma": "https://www.finma.ch/en/documentation/circulars/",
+    "co": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en",
+    "fadp": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+    "argv3": "https://www.fedlex.admin.ch/eli/cc/1993/2564_2564_2564/en",
+    "dr": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms?view=o365-worldwide",
+    "rh": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center"
+  }
+}

@@ -6,8 +6,15 @@
     <description>A weekly executive agenda for workplace leaders: Microsoft 365, identity and AI signals that pass the budget, risk and friction gate. By Phillip Büchler, ekston.ch.</description>
     <copyright>© 2026 Phillip Büchler, ekston.ch</copyright>
     <language>en-ch</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:00:00 +0100</lastBuildDate>
     <atom:link href="https://workplaceleaders.ch/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Switched On vs. Signed Off</title>
+      <link>https://workplaceleaders.ch/editions/2026-12-14/</link>
+      <guid isPermaLink="true">https://workplaceleaders.ch/editions/2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0100</pubDate>
+      <description>Claude models in Copilot went on by default for EU and EFTA tenants on 9 December, Copilot Cowork gets browser use on by default and can email people outside the company, and Copilot Code is rolling out. Record a decision with an owner for each setting before the rollout calendar makes it for you. Also this week: agent credits get a meter, December&#x27;s Windows update broke Bluetooth calls, and two exploited IIS and ASP.NET flaws need patching now.</description>
+    </item>
     <item>
       <title>Keep Everything vs. Keep What You Need</title>
       <link>https://workplaceleaders.ch/editions/2026-11-30/</link>

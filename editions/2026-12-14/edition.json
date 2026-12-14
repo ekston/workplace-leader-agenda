@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-14",
+  "date_long": "December 14, 2026",
+  "kw": "51",
+  "pubdate_rfc822": "Mon, 14 Dec 2026 07:00:00 +0100",
+  "tradeoff_title": "Switched On vs. Signed Off",
+  "headline_html": "Switched on<br><span class=\"red\">vs.</span> signed off.",
+  "summary": "Claude models in Copilot went on by default for EU and EFTA tenants on 9 December, Copilot Cowork gets browser use on by default and can email people outside the company, and Copilot Code is rolling out. Record a decision with an owner for each setting before the rollout calendar makes it for you. Also this week: agent credits get a meter, December's Windows update broke Bluetooth calls, and two exploited IIS and ASP.NET flaws need patching now.",
+  "tradeoff": [
+    [
+      "The Tension",
+      "In one week, four Copilot agent capabilities moved to on by default or general availability. Since 9 December, Claude models are enabled for all users in EU and EFTA tenants that never made a choice, hosted in the EU by default. Tenants that had allowed Claude only inside the Microsoft 365 apps lose that option and move to All users, with 'Models hosted within and outside the EU' selected (MC1546438). Copilot Cowork gets browser use on by default, working in a tab with the user's own sign-ins, from 15 December for Frontier and from 21 January for everyone (MC1585902). Cowork can also send, reply to and forward email outside the company; by default the user confirms each send, but a recurring task can be approved once and then run on its own (MC1583195). Copilot Code reaches general availability from mid-December (MC1587361). Each has an admin switch, and none waits for you to touch it. For Swiss firms, Anthropic is a Microsoft subprocessor, and Microsoft says flex routing can still send inference outside the EU Data Boundary at peak times."
+    ],
+    [
+      "The Leadership Call",
+      "Who signs off an agent capability before it reaches your users: someone in your organisation, or Microsoft's rollout calendar? In most tenants these settings sit with whoever holds the AI Administrator or Global Administrator role, on a Copilot settings page Microsoft has just renamed 'All settings' (MC1585918). A FINMA-regulated bank has to treat a new subprocessor in the data path as an outsourcing question under Circular 2018/3, and under the nFADP a new processor belongs in the records of processing activities. 'We didn't change anything' won't hold up well when the default changed underneath you."
+    ],
+    [
+      "The Decision",
+      "This week, list the four settings (Claude models and their hosting location, flex routing, Cowork browser use, Cowork external email) and record a decision for each, with a named owner and a review date. Where the review isn't done, pick the narrow option for now: Claude for named groups with 'Models hosted within the EU', browser use for a pilot group, external email on 'Require approval'. Widen them once Compliance, the data protection officer and, where needed, the FINMA outsourcing owner have signed off."
+    ]
+  ],
+  "figures": [
+    [
+      "16",
+      "Signals passed the gate",
+      false
+    ],
+    [
+      "6",
+      "High severity",
+      false
+    ],
+    [
+      "4",
+      "Pillars",
+      false
+    ],
+    [
+      "3",
+      "Calls to make",
+      false
+    ],
+    [
+      "21 Jan",
+      "Cowork browser use on by default worldwide",
+      true
+    ]
+  ],
+  "pillars": [
+    {
+      "n": "1",
+      "mark": "meter",
+      "tag": "Budget",
+      "name": "Financial & Licensing Realities",
+      "subtitle": "Agent credits get a meter, old servers get a bill",
+      "reality": "Since 7 December, Microsoft's Sales Development Agent and Service Agent are in paid preview for Frontier tenants, and every use consumes Copilot Credits (MC1584660). Agents already running can carry on without a spending policy for 60 days after 7 December, or until their Frontier licence expires, whichever comes first; after that they need an active policy. On Dynamics 365, Partner Center says that from January 2027 credit use will scale with the task: 'Simpler tasks might use fewer credits, and more complex tasks might use more.' That's honest, and it's also exactly the sentence that turns a fixed forecast into a guess. The change rolls out in two phases, 4 to 31 January and 21 January to 28 February. On the infrastructure side, Windows Server 2016 reaches the end of extended support on 13 January 2027 (MC1588463), and Windows 10 Enterprise LTSC 2021 leaves mainstream support the same day (MC1588460). After that, security updates come only through paid Extended Security Updates. And if you want Conditional Access for agents, Microsoft Learn lists Microsoft 365 E7, or an Agent 365 licence with at least Entra P1 or Microsoft 365 E3.",
+      "action": "Set a Copilot Credits spending policy now, with a limit per agent manager, so the end of the grace period in early February isn't the moment you find out what agents cost. Ask Dynamics 365 owners to note January credit use per agent as the baseline for the new model. Count your Windows Server 2016 and LTSC 2021 machines and decide for each one before 13 January: upgrade, retire or pay for ESU. If agent Conditional Access is on the security roadmap, get the licence question in front of Procurement before the next renewal.",
+      "sources": [
+        [
+          "MC1584660",
+          "mc:MC1584660"
+        ],
+        [
+          "Partner Center, Dec 2026",
+          "pc"
+        ],
+        [
+          "MC1588463",
+          "mc:MC1588463"
+        ],
+        [
+          "MC1588460",
+          "mc:MC1588460"
+        ],
+        [
+          "Conditional Access for agents",
+          "caagents"
+        ]
+      ]
+    },
+    {
+      "n": "2",
+      "mark": "frame",
+      "tag": "Risk",
+      "name": "Governance & Data Hygiene",
+      "subtitle": "Agents get new defaults, attackers get new flaws",
+      "reality": "The Claude change (MC1546438) has a detail that's easy to miss. If you had limited Claude to Copilot in the Microsoft 365 apps, you're now on All users with models hosted inside and outside the EU, which is wider than what you chose. With 'Models hosted within the EU' selected, processing stays in the EU Data Boundary, except that flex routing, if allowed, can move inference out at peak times. Microsoft also posted a data privacy notice titled 'Microsoft Online Services Subprocessor Disclosure' on 9 December (MC1585699); only a Global Administrator or Message Center Privacy Reader can read it, so we couldn't. On identity, Microsoft Learn's Agent ID page, updated on 9 December, lists new Conditional Access templates for agents: block high-risk agent identities, autonomous agents without a user, and agents acting on behalf of a user. Each token subject needs its own policy, so a policy for the agent identity doesn't cover the agent's user account. Meanwhile, Microsoft is tracking active exploitation of two critical flaws: CVE-2026-142748 in ASP.NET on .NET Framework, patched on 8 December, and CVE-2026-105519 in IIS, fixed by an out-of-band update on 10 December (MC1587046). Microsoft saw the ARTEX attack framework from our last edition in many of the ASP.NET attacks.",
+      "action": "Open the Anthropic setting today and check which option your tenant ended up on; if it says 'within and outside the EU' and nobody chose that, fix it and write down why. Ask your Privacy Reader to read MC1585699 and pass anything new to the data protection officer for the records of processing, and, at a FINMA-supervised firm, to the outsourcing register. Patch internet-facing IIS and .NET Framework servers this week rather than in the January cycle. Put the agent Conditional Access templates into report-only mode for a pilot, so you see what they'd block before they block it.",
+      "sources": [
+        [
+          "MC1546438",
+          "mc:MC1546438"
+        ],
+        [
+          "MC1585699",
+          "mc:MC1585699"
+        ],
+        [
+          "Agent ID, what's new",
+          "agentid"
+        ],
+        [
+          "Microsoft Security blog, IIS",
+          "iisblog"
+        ],
+        [
+          "MC1587046",
+          "mc:MC1587046"
+        ],
+        [
+          "FINMA circulars",
+          "finma"
+        ],
+        [
+          "nFADP",
+          "fadp"
+        ]
+      ]
+    },
+    {
+      "n": "3",
+      "mark": "pulse",
+      "tag": "DEX",
+      "name": "Digital Employee Experience",
+      "subtitle": "December's patch, in instalments",
+      "reality": "Patch Tuesday turned into a short series this month, with two sequels by Friday. The 8 December update KB5135566 stopped some devices from making or receiving calls through Bluetooth hands-free, including Microsoft Phone Link; headphones and speakers weren't affected, according to heise. Microsoft released the optional out-of-band fix KB5143899 on 11 December (MC1588616). On the same release health page, installs of the December update can fail with 0x800f081f, sometimes at 99%, on devices that had installed the October preview KB5127936. As of 11 December the status was 'Investigating', with no workaround. The IIS fix from 10 December installs automatically. Separately, Microsoft is rolling Microsoft 365 Apps on Windows 10, Windows Server 2019 and Windows Server 2022 back to version 2608, from early December to late January, whichever update tool you use (MC1585908). Those devices then get security updates only, until 10 October 2028. If you run Office on Server 2019 or 2022 terminal servers, that's your shared desktops.",
+      "action": "Push KB5143899 to the groups that live on headset calls, such as sales and support, instead of waiting for January. Before you force the December update, find the devices that took the October preview and keep them in a later ring until Microsoft posts a fix. Use Inventory in the Microsoft 365 Apps admin center to see which devices will roll back, and tell the people on those terminal servers before features go missing. Give the helpdesk one page covering all three.",
+      "sources": [
+        [
+          "MC1588616",
+          "mc:MC1588616"
+        ],
+        [
+          "Windows 11 24H2 release health",
+          "rh24"
+        ],
+        [
+          "heise",
+          "heise"
+        ],
+        [
+          "MC1585908",
+          "mc:MC1585908"
+        ]
+      ]
+    },
+    {
+      "n": "4",
+      "mark": "rings",
+      "tag": "Culture",
+      "name": "Culture, Adoption & Change Velocity",
+      "subtitle": "Shadow AI grows in the approval queue",
+      "reality": "A survey published on 8 December by the Japanese media company Intergu asked 346 people who use generative AI at work about the rules. 58% had used AI tools their company hadn't approved, or used approved ones against the rules, and the most common reason, at 39%, was that internal request and approval steps take too long. Managers (72%) and executives (82%) scored higher than staff, though those groups were small (32 and 11 people). It's a vendor survey from Japan, so treat the figures as a hint about direction. On the paid side, Fortune reported on 9 December that Microsoft's Copilot chief wouldn't give a newer seat count than the 30 million paid seats Microsoft announced in July; on the same stage, usability was named as the complaint heard most often. From mid-December, the Copilot usage report can export user-level data for a single day within the last seven days (MC1587349), and Microsoft counts a user as active only after an intentional action such as a submitted prompt. The Viva Copilot Agent Dashboard preview ends on 15 January without reaching general availability (MC1166852). As an illustrative case, picture Adele Vance in Treasury: her request for an approved AI tool has sat in a queue for weeks, so she pastes the cash forecast into a personal chatbot instead.",
+      "action": "Measure how long an AI tool request takes from ask to answer, and publish a short list of which data may go into which tool. That's cheaper than chasing every unapproved app. Use the by-day export to check active seats before your Copilot renewal, but agree with HR and the data protection officer how per-user data is used; Article 26 of Ordinance 3 to the Employment Act limits monitoring of employee behaviour (our reading, not legal advice). If you use the Agent Dashboard, export its data before 15 January.",
+      "sources": [
+        [
+          "Intergu survey (PR Times)",
+          "intergu"
+        ],
+        [
+          "Fortune",
+          "fortune"
+        ],
+        [
+          "MC1587349",
+          "mc:MC1587349"
+        ],
+        [
+          "Copilot usage report",
+          "usage"
+        ],
+        [
+          "MC1166852",
+          "mc:MC1166852"
+        ],
+        [
+          "ArGV 3",
+          "argv3"
+        ]
+      ]
+    }
+  ],
+  "calls": [
+    [
+      "CISO / Identity Lead",
+      "Check which Anthropic option the tenant is on after 9 December and decide on flex routing, with Compliance in the room. Set Cowork external email to 'Require approval' and limit browser use to a pilot group before 21 January. Patch exposed IIS and .NET Framework servers this week, and run the agent Conditional Access templates in report-only mode."
+    ],
+    [
+      "Finance / Procurement Lead",
+      "Agree a Copilot Credits spending policy with a cap per agent manager before the grace period ends in early February, and ask Dynamics 365 owners for a January credit baseline. Decide upgrade, retirement or ESU for every Server 2016 and LTSC 2021 machine before 13 January. Price Agent 365 if Security wants Conditional Access for agents."
+    ],
+    [
+      "DEX / Endpoint Lead",
+      "Send KB5143899 to the headset-heavy teams now. Hold the December update on devices that had the October preview until Microsoft has a fix for 0x800f081f. Check the Microsoft 365 Apps inventory for Windows 10 and terminal server rollbacks, and give the helpdesk a note on Cowork's consent prompt and on external emails held as drafts."
+    ]
+  ],
+  "antipattern_head": "Stop treating 'no selection' as a decision you haven't made.",
+  "antipattern_body": "This month Microsoft made it official. A tenant that never touched the Claude setting woke up with Claude on for all users, and a tenant that chose a narrow option was moved to a wider one. Browser use and external email in Cowork follow the same pattern, on by default with a switch somewhere in the admin center. Waiting to see how it goes is now a choice with a date on it. Put each agent setting on a list with an owner, decide it, and write down why, so the next audit finds a decision instead of a default.",
+  "cliffs": [
+    [
+      "14.12.2026",
+      "Swiss 'Store customer data in-country' choice takes effect (reminder)",
+      "Data residency, Product Terms",
+      false
+    ],
+    [
+      "15.12.2026",
+      "Copilot Cowork browser use on by default for Frontier tenants",
+      "MC1585902",
+      false
+    ],
+    [
+      "16.12.2026",
+      "Microsoft 365 data location choice opens for eligible tenants, including Swiss Education tenants; selections take effect 9 March 2027",
+      "Partner Center",
+      false
+    ],
+    [
+      "Mid-Dec 2026",
+      "Copilot Code generally available (Standard Release); Cowork external email control reaches general availability by late December",
+      "MC1587361, MC1583195",
+      true
+    ],
+    [
+      "31.12.2026",
+      "App Builder agent and vibe.powerapps.com retired; download or migrate apps",
+      "MC1505609",
+      false
+    ],
+    [
+      "04.01.2027",
+      "Dynamics 365 agents start task-based Copilot Credit billing (phase 1 to 31 January, phase 2 from 21 January)",
+      "Partner Center",
+      false
+    ],
+    [
+      "13.01.2027",
+      "Windows Server 2016 extended support and Windows 10 Enterprise LTSC 2021 mainstream support end",
+      "MC1588463, MC1588460",
+      true
+    ],
+    [
+      "15.01.2027",
+      "Viva Copilot Agent Dashboard preview ends; export data before then",
+      "MC1166852",
+      false
+    ],
+    [
+      "21.01.2027",
+      "Copilot Cowork browser use on by default worldwide",
+      "MC1585902",
+      true
+    ],
+    [
+      "Early Feb 2027",
+      "Sales Development and Service Agent grace period ends (60 days after 7 December); spending policy required",
+      "MC1584660",
+      false
+    ],
+    [
+      "01.02.2027",
+      "Microsoft-provided SMS and voice MFA starts retiring (reminder)",
+      "Partner Center",
+      true
+    ]
+  ],
+  "items": [
+    {
+      "title": "Claude models in Copilot on by default for EU and EFTA tenants with no choice recorded; 'Copilot apps only' option retired",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "High",
+      "deadline": "Since 9 Dec 2026",
+      "sortDate": "2026-12-09",
+      "teams": "IT, Compliance, Legal, DPO",
+      "mc": "MC1546438",
+      "sowhat": "From 9 December, tenants with no selection get Claude for all users with 'Models hosted within the EU'. Tenants that allowed Claude only in Microsoft 365 apps move to All users with models hosted within and outside the EU. Flex routing can still move inference outside the EU Data Boundary at peak times.",
+      "action": "Check the Anthropic setting now, choose hosting and scope on purpose, decide on flex routing, and record the decision for the outsourcing register and records of processing.",
+      "url": "mc:MC1546438",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Copilot Cowork browser use on by default (Frontier from 15 December, worldwide from 21 January)",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk",
+        "Friction"
+      ],
+      "severity": "High",
+      "deadline": "15 Dec 2026 / 21 Jan 2027",
+      "sortDate": "2026-12-15",
+      "teams": "IT, Security, Helpdesk",
+      "mc": "MC1585902",
+      "sowhat": "Cowork can do web tasks in Edge or the Copilot app with the user's own sign-ins. Conditional Access, DLP and Edge policies still apply, users see a one-time consent notice, and activity goes to the unified audit log. A previously changed setting is kept.",
+      "action": "Limit local browser use to a pilot group in the admin center, and set the Edge allow and block lists for Copilot browser use before 21 January.",
+      "url": "mc:MC1585902",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Copilot Cowork can send email outside the organisation; new admin control with Allow (default), Require approval and Restrict",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "High",
+      "deadline": "GA mid–late Dec 2026",
+      "sortDate": "2026-12-16",
+      "teams": "IT, Compliance, Security",
+      "mc": "MC1583195",
+      "sowhat": "By default Cowork asks the user before an external send, but a recurring task can be approved once and then send on every run. 'Require approval' asks every time; 'Restrict' saves external mail as drafts, with a domain allow list.",
+      "action": "Choose 'Require approval' or 'Restrict' until Compliance has reviewed it, list the partner domains you'll allow, and tell users that scheduled tasks may pause for approval.",
+      "url": "mc:MC1583195",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Microsoft Copilot Code generally available; Code settings move into Copilot admin controls",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk",
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "Mid-Dec 2026 (Deferred: mid-Jan 2027)",
+      "sortDate": "2026-12-15",
+      "teams": "IT, Security, Finance",
+      "mc": "MC1587361",
+      "sowhat": "Copilot Code reaches licensed users enabled through a spending policy. Execution location, Sandbox and automatic approval settings become Copilot controls, local Work IQ access needs extra admin consent, and local plugins need a separate policy or may stop working.",
+      "action": "Review execution location, Sandbox and Work IQ settings, configure the plugins policy, and decide which users the spending policy covers.",
+      "url": "mc:MC1587361",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Microsoft posts a data privacy notice on its Online Services subprocessor list",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2026-12-09",
+      "teams": "DPO, Compliance, Legal",
+      "mc": "MC1585699",
+      "sowhat": "The content is visible only to Global Administrators or Message Center Privacy Readers, so we couldn't read it. Subprocessor changes matter for FINMA outsourcing registers and nFADP records of processing.",
+      "action": "Have your Privacy Reader read it this week and pass changes to the data protection officer and outsourcing owner.",
+      "url": "mc:MC1585699",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Sales Development Agent and Service Agent enter paid preview on Copilot Credits; spending policy required after 60 days",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "Early Feb 2027 (60 days after 7 Dec)",
+      "sortDate": "2027-02-05",
+      "teams": "Finance, IT, Sales, Service",
+      "mc": "MC1584660",
+      "sowhat": "Since 7 December, use of both Frontier agents consumes Copilot Credits. Existing agents can run without a spending policy for 60 days after 7 December or until their Frontier licence expires; after that an active policy is required.",
+      "action": "Create a Copilot Credits spending policy covering all agent managers, with limits, and use the credit estimator before the grace period ends.",
+      "url": "mc:MC1584660",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Dynamics 365 agents move to task-based Copilot Credit usage from January 2027",
+      "feed": "Partner Center",
+      "lenses": [
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "4 Jan – 28 Feb 2027",
+      "sortDate": "2027-01-04",
+      "teams": "Finance, Business apps owners",
+      "mc": "",
+      "sowhat": "Credit use will scale with the task instead of a fixed number per action, in two phases (4–31 January, 21 January–28 February), and MCP tools in Business Central, ERP and Commerce move to usage-based billing in early 2027.",
+      "action": "Record January credit use per agent as a baseline and review spending limits after phase 1.",
+      "url": "pc",
+      "site": "learn.microsoft.com"
+    },
+    {
+      "title": "Microsoft 365 data location choice opens on 16 December, including Swiss Education tenants",
+      "feed": "Partner Center",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "Low",
+      "deadline": "16 Dec 2026 (takes effect 9 Mar 2027)",
+      "sortDate": "2026-12-16",
+      "teams": "IT, DPO",
+      "mc": "",
+      "sowhat": "Eligible tenants, including Education tenants in Switzerland, can choose in-country storage or the macro region (for the five European countries, the EU Data Boundary). For Education tenants it records a preference, not a contractual commitment. No data moves before 9 March 2027.",
+      "action": "If you run a Swiss Education tenant, check the Data location card and record the choice with the data protection officer.",
+      "url": "pc",
+      "site": "learn.microsoft.com"
+    },
+    {
+      "title": "Entra Agent ID adds Conditional Access templates for high-risk, autonomous and on-behalf-of agents",
+      "feed": "Entra/Security",
+      "lenses": [
+        "Risk",
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2026-12-09",
+      "teams": "Security, Identity, Procurement",
+      "mc": "",
+      "sowhat": "New templates block high-risk agent identities and cover autonomous and on-behalf-of access. Each token subject needs its own policy. Conditional Access for agents needs Microsoft 365 E7, or Agent 365 with Entra P1 or Microsoft 365 E3.",
+      "action": "Pilot the templates in report-only mode and settle the licence question before the next renewal.",
+      "url": "agentid",
+      "site": "learn.microsoft.com"
+    },
+    {
+      "title": "Active exploitation of ASP.NET (CVE-2026-142748) and IIS (CVE-2026-105519) flaws; IIS fixed out of band",
+      "feed": "Entra/Security",
+      "lenses": [
+        "Risk"
+      ],
+      "severity": "High",
+      "deadline": "Patch now",
+      "sortDate": "2026-12-10",
+      "teams": "Security, Infrastructure",
+      "mc": "MC1587046",
+      "sowhat": "Microsoft is tracking active exploitation of both. The ASP.NET fix shipped on 8 December, the IIS fix in an out-of-band update on 10 December, and Microsoft observed the ARTEX framework in many of the ASP.NET attacks.",
+      "action": "Patch internet-facing IIS and .NET Framework servers this week and follow the mitigation guidance in Microsoft's post.",
+      "url": "iisblog",
+      "site": "microsoft.com"
+    },
+    {
+      "title": "December Windows update breaks Bluetooth hands-free calling; optional out-of-band fix KB5143899",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Friction"
+      ],
+      "severity": "High",
+      "deadline": "Fix available 11 Dec 2026",
+      "sortDate": "2026-12-11",
+      "teams": "Endpoint, Helpdesk, Sales, Support",
+      "mc": "MC1588616",
+      "sowhat": "After KB5135566, devices using the Bluetooth Hands-Free Profile, including Phone Link, might not make or receive calls. The fix is optional, so it won't arrive on its own through Windows Update.",
+      "action": "Deploy KB5143899 to call-heavy groups now and add it to the helpdesk script for headset complaints.",
+      "url": "mc:MC1588616",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "December update can fail with 0x800f081f on devices that had the October preview",
+      "feed": "Community sentiment",
+      "lenses": [
+        "Friction"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2026-12-11",
+      "teams": "Endpoint, Helpdesk",
+      "mc": "",
+      "sowhat": "Windows release health lists install failures, sometimes at 99%, limited so far to devices with October preview KB5127936. Status was 'Investigating' on 11 December, with no workaround.",
+      "action": "Identify devices with the October preview and hold them in a later ring until Microsoft posts a fix.",
+      "url": "rh24",
+      "site": "learn.microsoft.com"
+    },
+    {
+      "title": "Microsoft 365 Apps rolled back to version 2608 on Windows 10, Server 2019 and Server 2022",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Friction",
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "Dec 2026 – late Jan 2027",
+      "sortDate": "2026-12-15",
+      "teams": "Endpoint, Infrastructure, Helpdesk",
+      "mc": "MC1585908",
+      "sowhat": "Devices that moved past 2608 go back to it, whatever update tool is used, and then get security updates only until 10 October 2028. That includes terminal servers on Server 2019 and 2022.",
+      "action": "Check Inventory in the Microsoft 365 Apps admin center, warn affected users, and add these devices to the OS upgrade plan.",
+      "url": "mc:MC1585908",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Windows Server 2016 extended support and Windows 10 Enterprise LTSC 2021 mainstream support end on 13 January 2027",
+      "feed": "M365 Message Center",
+      "lenses": [
+        "Budget",
+        "Risk"
+      ],
+      "severity": "High",
+      "deadline": "13 Jan 2027",
+      "sortDate": "2027-01-13",
+      "teams": "Infrastructure, Finance",
+      "mc": "MC1588463",
+      "sowhat": "After the January 2027 update, security fixes for both continue only through paid Extended Security Updates (the IoT edition of LTSC 2021 keeps updates until 2032).",
+      "action": "Decide upgrade, retirement or ESU per machine and budget ESU where you need it.",
+      "url": "mc:MC1588463",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Copilot usage report adds a single-day user-level export; Microsoft won't give a newer seat count",
+      "feed": "Analyst/C-suite",
+      "lenses": [
+        "Budget"
+      ],
+      "severity": "Medium",
+      "deadline": "Mid-Dec 2026",
+      "sortDate": "2026-12-15",
+      "teams": "Finance, IT, HR",
+      "mc": "MC1587349",
+      "sowhat": "Admins can export one day of user-level Copilot usage from the last seven days. Fortune reported on 9 December that Microsoft's Copilot chief wouldn't update the 30 million paid seats figure from July, and usability was named on stage as the main complaint.",
+      "action": "Use the export to check active seats before renewal, and agree with HR and the data protection officer how per-user data may be used.",
+      "url": "mc:MC1587349",
+      "site": "mc.merill.net"
+    },
+    {
+      "title": "Survey: 58% of workplace AI users have used unapproved AI; top reason is slow approval",
+      "feed": "Analyst/C-suite",
+      "lenses": [
+        "Friction",
+        "Risk"
+      ],
+      "severity": "Medium",
+      "deadline": "",
+      "sortDate": "2099-01-01",
+      "teams": "IT, HR, Compliance",
+      "mc": "",
+      "sowhat": "Intergu's survey (Japan, 346 workplace AI users, November 2026, vendor survey) found 39% cite slow internal request and approval steps as the reason. Managers and executives scored higher, on small samples.",
+      "action": "Measure AI request lead times and publish a simple list of which data may go into which tool.",
+      "url": "intergu",
+      "site": "prtimes.jp"
+    }
+  ],
+  "discarded": "The Copilot settings page renamed to 'All settings' (MC1585918, used only for context), Site Builder with Copilot in SharePoint (MC1588807), the new Purview Data Classification Contributor role for a Microsoft-managed agent (MC1588801), Teams voice phishing detection, off by default (MC1584670), Copilot Workspaces memory (MC1584668), passkeys as a first MFA method (MC1450133) and Windows Hello for Business as a standalone MFA factor (MC1450134), the SMS first-factor sign-in clean-up timeline update (MC1465763), the Windows Server 2025 SMI-S hotpatch note (MC1584388), the December Scan Cab notices, the VBScript FAQ (MC1588533), and the Teams meeting AI policy split (MC1532253) and Edge Manifest V2 retirement (MC1585913), which start in January 2027 and will be covered then. Partner Center items for resellers only (CSP authorisation dashboard, partner agreement update) were left out.",
+  "method": "Signals from 7 to 14 December 2026 across Message Center (via the public mirror at mc.merill.net, whose feed had nothing newer than 12 December), the December 2026 Partner Center announcements, Microsoft Learn, the Microsoft Security blog, Windows release health, and news and analyst coverage. There was no edition on 7 December, so a few items first posted earlier (MC1546438 from November, the Windows Server 2016 date) appear because they were updated or reminded in this window. r/sysadmin couldn't be read directly (the fetch got a 403), and the Neowin and HR Briefing pages also returned 403, so the patch picture rests on Microsoft's release health page, Message Center and heise. We couldn't read MC1585699: it's restricted to Privacy Readers. The 'early February' end of the agent grace period is our count of 60 days from 7 December. The Intergu figures come from the company's press release on PR Times (in Japanese), a vendor survey from Japan with small manager and executive subgroups. The Fortune seat figure is Microsoft's July number as reported by Fortune. The FINMA, nFADP and ArGV 3 readings are ours, not legal advice.",
+  "urls": {
+    "pc": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
+    "rh24": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+    "heise": "https://www.heise.de/en/news/Unplanned-Windows-update-brings-problems-11558467.html",
+    "iisblog": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "agentid": "https://learn.microsoft.com/en-us/entra/agent-id/whats-new-agent-id",
+    "caagents": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id",
+    "fortune": "https://fortune.com/2026/12/09/microsoft-copilot-jacob-andreou-nature-is-healing-brainstorm-ai/",
+    "intergu": "https://prtimes.jp/main/html/rd/p/000000088.000076295.html",
+    "usage": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage?view=o365-worldwide",
+    "finma": "https://www.finma.ch/en/documentation/circulars/",
+    "fadp": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+    "argv3": "https://www.fedlex.admin.ch/eli/cc/1993/2564_2564_2564/en",
+    "dr": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms?view=o365-worldwide"
+  }
+}

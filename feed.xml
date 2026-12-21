@@ -6,8 +6,15 @@
     <description>A weekly executive agenda for workplace leaders: Microsoft 365, identity and AI signals that pass the budget, risk and friction gate. By Phillip Büchler, ekston.ch.</description>
     <copyright>© 2026 Phillip Büchler, ekston.ch</copyright>
     <language>en-ch</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:00:00 +0100</lastBuildDate>
     <atom:link href="https://workplaceleaders.ch/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Blocking vs. Watching</title>
+      <link>https://workplaceleaders.ch/editions/2026-12-21/</link>
+      <guid isPermaLink="true">https://workplaceleaders.ch/editions/2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0100</pubDate>
+      <description>On 23 December, Microsoft retires the old Defender onboarding for Copilot Studio agents, and blocking rules set up through it won&#x27;t carry over. Without new rules, agents drop to audit mode: Defender still raises alerts but no longer stops risky actions. Check before Wednesday whether your agents are still blocked. Also this week: Copilot Credit Capacity Packs rise from $200 to $250 on 1 January, Grok models get a subprocessor setting with a default date on 21 January, and two Microsoft 365 disruptions hit Europe on 14 and 17 December.</description>
+    </item>
     <item>
       <title>Switched On vs. Signed Off</title>
       <link>https://workplaceleaders.ch/editions/2026-12-14/</link>
